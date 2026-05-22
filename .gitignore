@@ -1,0 +1,19 @@
+# Data and secrets
+/data/
+**/kaggle.json
+**/access_token
+.kaggle/
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Environments
+venv/
+.venv/
+
+# Logs
+*.log
